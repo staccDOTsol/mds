@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 # If you're new round these parts...
 
 These are research notes written between January 27 and February 15, 2025, while *Aguilar v. Baton Corporation Ltd. d/b/a Pump.Fun* was being filed in the Southern District of New York (No. 1:25-cv-00880). The author had worked on the Pump.fun team in 2024. Five commits on January 30, 2025, the day the first complaint was filed, came from a Burwick Law account. They are the interview questions in [storytime.md](storytime.md).
